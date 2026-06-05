@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cam Ranh AI Academy & Services</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" data-nav="home" aria-label="Cam Ranh AI">
+          <span class="brand-mark">CR</span>
+          <span>
+            <strong>Cam Ranh AI</strong>
+            <small>Academy & Services</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Điều hướng chính">
+          <button class="nav-link active" data-nav="home">Trang chủ</button>
+          <button class="nav-link" data-nav="catalog">Khóa học</button>
+          <button class="nav-link" data-nav="courseLdp">LDP khóa học</button>
+          <button class="nav-link" data-nav="services">Dịch vụ AI</button>
+          <button class="nav-link" data-nav="account">Tài khoản</button>
+          <button class="nav-link" data-nav="admin">Admin</button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button class="icon-button" id="cartButton" aria-label="Mở giỏ hàng">
+            <span class="button-icon">Cart</span>
+            <span id="cartCount">0</span>
+          </button>
+          <button class="ghost-button" id="loginButton">Đăng nhập</button>
+        </div>
+      </header>
+
+      <div class="platform-layout">
+        <aside class="smart-sidebar" aria-label="Bảng điều khiển mua khóa học">
+          <div class="sidebar-card profile-card">
+            <span class="status-dot"></span>
+            <div>
+              <strong>AI Learning Hub</strong>
+              <small>Dashboard học viên + mua khóa học</small>
+            </div>
+          </div>
+
+          <div class="sidebar-card">
+            <p class="sidebar-label">Mua nhanh</p>
+            <button class="sidebar-buy active" data-nav="catalog">
+              <span>Khóa học</span>
+              <strong id="sidebarCourseCount">0</strong>
+            </button>
+            <button class="sidebar-buy" data-nav="services">
+              <span>Dịch vụ AI</span>
+              <strong id="sidebarServiceCount">0</strong>
+            </button>
+            <button class="sidebar-buy" data-nav="courseLdp">
+              <span>Ưu đãi LDP</span>
+              <strong>-35%</strong>
+            </button>
+          </div>
+
+          <div class="sidebar-card sidebar-path">
+            <p class="sidebar-label">Lộ trình đề xuất</p>
+            <ol>
+              <li>AI nền tảng</li>
+              <li>AI Marketing</li>
+              <li>Automation</li>
+              <li>AI Agent</li>
+            </ol>
+          </div>
+
+          <div class="sidebar-card checkout-card">
+            <span>Giỏ hàng hiện tại</span>
+            <strong id="sidebarCartTotal">0đ</strong>
+            <button class="primary-button full-button" id="sidebarCheckout">Thanh toán</button>
+          </div>
+        </aside>
+
+      <main>
+        <section class="section hero-section active" id="home">
+          <div class="hero-copy">
+            <p class="eyebrow">AI learning platform + service marketplace</p>
+            <h1>Học AI bài bản, mua dịch vụ AI và quản lý doanh thu trên một nền tảng.</h1>
+            <p class="hero-text">
+              Website dành cho trung tâm đào tạo AI, agency triển khai automation,
+              bán tài khoản AI, prompt pack, workflow, khóa học và dịch vụ tư vấn.
+            </p>
+            <div class="hero-actions">
+              <button class="primary-button" data-nav="catalog">Xem khóa học</button>
+              <button class="secondary-button" data-nav="admin">Mở admin demo</button>
+            </div>
+            <div class="hero-metrics">
+              <div>
+                <strong id="homeRevenue">0đ</strong>
+                <span>Doanh thu demo</span>
+              </div>
+              <div>
+                <strong id="homeOrders">0</strong>
+                <span>Đơn hàng</span>
+              </div>
+              <div>
+                <strong>24/7</strong>
+                <span>Hỗ trợ học viên</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-console" aria-label="Bảng điều khiển nền tảng AI">
+            <div class="console-head">
+              <span>AI Commerce Console</span>
+              <small>Live preview</small>
+            </div>
+            <div class="console-grid">
+              <div class="signal-panel panel-wide">
+                <span class="panel-label">Workflow bán chạy</span>
+                <strong>AI Marketing Automation</strong>
+                <div class="progress-track">
+                  <span style="width: 78%"></span>
+                </div>
+              </div>
+              <div class="signal-panel">
+                <span class="panel-label">Conversion</span>
+                <strong>8.6%</strong>
+              </div>
+              <div class="signal-panel">
+                <span class="panel-label">Learners</span>
+                <strong>1,240</strong>
+              </div>
+              <div class="ai-map panel-wide">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="workflow-builder">
+            <div class="workflow-copy">
+              <p class="eyebrow">Animated workflow builder</p>
+              <h2>Kết nối khóa học, công cụ AI và dịch vụ thành một quy trình bán hàng tự động.</h2>
+              <p>
+                Các thẻ workflow mô phỏng cách học viên đi từ xem landing page,
+                mua khóa học, thanh toán QR, nhận tài khoản, học bài và tích điểm.
+              </p>
+            </div>
+            <div class="stacked-cards" aria-label="Workflow thẻ xếp chồng">
+              <article class="workflow-card card-one">
+                <span>01</span>
+                <strong>Landing page khóa học</strong>
+                <small>Pain point, demo, kết quả, review học viên</small>
+              </article>
+              <article class="workflow-card card-two">
+                <span>02</span>
+                <strong>Thanh toán online</strong>
+                <small>QR demo, MoMo, VNPay, PayOS, Stripe</small>
+              </article>
+              <article class="workflow-card card-three">
+                <span>03</span>
+                <strong>Kích hoạt học viên</strong>
+                <small>Thư viện khóa học, tiến độ, điểm hoàn thành</small>
+              </article>
+              <article class="workflow-card card-four">
+                <span>04</span>
+                <strong>Admin dashboard</strong>
+                <small>CRUD sản phẩm, doanh thu, đơn hàng, hiệu suất</small>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="catalog">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Learning catalog</p>
+              <h2>Khóa học AI theo nhu cầu thực tế</h2>
+            </div>
+            <div class="filter-bar" role="tablist" aria-label="Lọc sản phẩm">
+              <button class="filter-button active" data-filter="all">Tất cả</button>
+              <button class="filter-button" data-filter="course">Khóa học</button>
+              <button class="filter-button" data-filter="service">Dịch vụ</button>
+              <button class="filter-button" data-filter="account">Tài khoản</button>
+            </div>
+          </div>
+          <div class="catalog-grid" id="catalogGrid"></div>
+        </section>
+
+        <section class="section" id="courseLdp">
+          <div class="course-hero">
+            <div>
+              <p class="eyebrow">Attention / Hook chuyển đổi</p>
+              <h2>Biến AI thành quy trình làm việc thật trong 30 ngày, không cần biết code.</h2>
+              <p>
+                Khóa học dành cho marketer, creator, người đi làm và chủ doanh nghiệp nhỏ muốn dùng AI để tạo content,
+                bán hàng, automation và báo cáo có thể đo lường.
+              </p>
+              <ul class="hero-bullet-list">
+                <li>Tạo content plan, script, caption và hình ảnh bằng workflow AI.</li>
+                <li>Kết nối AI với Google Sheets, CRM mini và báo cáo campaign.</li>
+                <li>Nhận template, prompt pack, dashboard học viên và điểm hoàn thành.</li>
+              </ul>
+              <div class="hero-actions">
+                <button class="primary-button" data-open-qr="course-ai-marketing">Thanh toán QR - Kích hoạt khóa học</button>
+                <button class="secondary-button" data-nav="account">Xem dashboard học viên</button>
+              </div>
+              <div class="ldp-proof-strip">
+                <span><strong>36</strong> bài thực hành</span>
+                <span><strong>200+</strong> prompt mẫu</span>
+                <span><strong>30 ngày</strong> lộ trình ứng dụng</span>
+              </div>
+            </div>
+            <div class="course-offer-card">
+              <span class="tag">Ưu đãi khai giảng</span>
+              <strong>1.990.000đ</strong>
+              <small>Giá gốc 2.990.000đ - tặng Prompt Pack 200 mẫu và dashboard học viên.</small>
+              <div class="mini-qr" id="ldpMiniQr" aria-label="QR thanh toán khóa học"></div>
+              <button class="primary-button full-button" data-add-cart="course-ai-marketing">Thêm khóa Pro vào giỏ</button>
+            </div>
+          </div>
+
+          <div class="ldp-grid">
+            <article class="ldp-card pain-card">
+              <span>Interest / Nỗi đau</span>
+              <h3>Bạn không thiếu công cụ AI. Bạn thiếu một quy trình để dùng AI vào việc thật.</h3>
+              <p>Content vẫn rời rạc, báo cáo vẫn thủ công, prompt dùng xong bỏ đó và team chưa có cách lặp lại kết quả.</p>
+            </article>
+            <article class="ldp-card solution-card">
+              <span>Desire / Giải pháp</span>
+              <h3>Học theo workflow: insight, script, visual, lịch đăng, automation và báo cáo.</h3>
+              <p>Mỗi module có template, prompt, checklist và bài thực hành theo case marketing, bán hàng và vận hành.</p>
+            </article>
+            <article class="ldp-card result-card">
+              <span>Action / Kết quả</span>
+              <h3>Sau 30 ngày, bạn có một bộ workflow AI cá nhân có thể áp dụng lại mỗi tuần.</h3>
+              <p>Học viên quản lý khóa đã mua, tiến độ, điểm hoàn thành và tài nguyên trong dashboard riêng.</p>
+            </article>
+          </div>
+
+          <section class="ldp-band ldp-blue">
+            <div class="ldp-heading centered">
+              <span class="mini-label">Lộ trình 30 ngày</span>
+              <h3>Từ biết dùng ChatGPT đến xây được workflow AI có kết quả</h3>
+            </div>
+            <div class="module-roadmap">
+              <article>
+                <span>Tuần 1</span>
+                <strong>Nền tảng prompt & kiểm chứng</strong>
+                <p>Viết prompt rõ mục tiêu, kiểm tra đầu ra, tránh lỗi dữ liệu và dùng AI an toàn.</p>
+              </article>
+              <article>
+                <span>Tuần 2</span>
+                <strong>Content & marketing workflow</strong>
+                <p>Tạo content plan, script short-form, caption, landing copy và lịch đăng.</p>
+              </article>
+              <article>
+                <span>Tuần 3</span>
+                <strong>Automation & báo cáo</strong>
+                <p>Kết nối AI với Sheet, form, CRM mini và dashboard đo hiệu suất campaign.</p>
+              </article>
+              <article>
+                <span>Tuần 4</span>
+                <strong>Đóng gói hệ thống cá nhân</strong>
+                <p>Bàn giao workflow, template, checklist và kế hoạch áp dụng cho công việc thật.</p>
+              </article>
+            </div>
+            <div class="center-action">
+              <button class="primary-button" data-open-qr="course-ai-marketing">Giữ chỗ khóa Pro</button>
+            </div>
+          </section>
+
+          <section class="ldp-band ldp-cream">
+            <div class="ldp-heading centered">
+              <span class="mini-label">Interest / Phân loại người học</span>
+              <h3>Khóa học này phù hợp nếu bạn muốn AI tạo ra kết quả công việc, không chỉ câu trả lời hay</h3>
+            </div>
+            <div class="audience-grid">
+              <article>
+                <span class="audience-icon">AI</span>
+                <strong>Người đi làm</strong>
+                <p>Tăng tốc viết, phân tích, báo cáo và xử lý tài liệu hằng ngày.</p>
+              </article>
+              <article>
+                <span class="audience-icon">MK</span>
+                <strong>Marketer & creator</strong>
+                <p>Xây workflow content, quảng cáo, kịch bản video và dashboard campaign.</p>
+              </article>
+              <article>
+                <span class="audience-icon">SME</span>
+                <strong>Chủ doanh nghiệp nhỏ</strong>
+                <p>Ứng dụng AI vào bán hàng, chăm sóc khách hàng và vận hành tinh gọn.</p>
+              </article>
+              <article>
+                <span class="audience-icon">EDU</span>
+                <strong>Giảng viên & trainer</strong>
+                <p>Thiết kế bài giảng, tài liệu, quiz và hệ thống đánh giá học viên.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="ldp-band ldp-gold">
+            <div class="ldp-heading centered">
+              <span class="mini-label red">Desire / Bonus tăng giá trị</span>
+              <h3>Tài liệu và template giúp bạn áp dụng ngay sau buổi học</h3>
+            </div>
+            <div class="resource-row featured-resources">
+              <article class="resource-card">
+                <div class="resource-cover cover-teal">
+                  <span>Open AI</span>
+                  <strong>Prompt Playbook</strong>
+                </div>
+                <h4>50 prompt AI cho người đi làm</h4>
+                <p>Checklist prompt cho email, báo cáo, kế hoạch và tóm tắt.</p>
+                <button class="small-button" data-add-cart="template-prompt-pack">Nhận tài liệu</button>
+              </article>
+              <article class="resource-card">
+                <div class="resource-cover cover-blue">
+                  <span>Workflow</span>
+                  <strong>AI Canvas</strong>
+                </div>
+                <h4>Bản đồ xây workflow AI</h4>
+                <p>Mẫu phân tích quy trình trước khi tự động hóa bằng AI.</p>
+                <button class="small-button" data-add-cart="course-ai-foundation">Học ngay</button>
+              </article>
+              <article class="resource-card">
+                <div class="resource-cover cover-coral">
+                  <span>Skill</span>
+                  <strong>AI Marketing</strong>
+                </div>
+                <h4>Kịch bản video bằng AI</h4>
+                <p>Khung viết script, hook, CTA và caption cho short-form.</p>
+                <button class="small-button" data-add-cart="course-ai-marketing">Mua khóa học</button>
+              </article>
+              <article class="resource-card">
+                <div class="resource-cover cover-dark">
+                  <span>Business</span>
+                  <strong>AI Audit</strong>
+                </div>
+                <h4>Checklist audit doanh nghiệp</h4>
+                <p>Đánh giá dữ liệu, rủi ro, công cụ và hiệu quả triển khai AI.</p>
+                <button class="small-button" data-add-cart="service-business-audit">Tư vấn</button>
+              </article>
+            </div>
+          </section>
+
+          <section class="ldp-band ldp-blue">
+            <div class="ldp-heading centered">
+              <span class="mini-label red">Desire / Sản phẩm liên quan</span>
+              <h3>Học theo lộ trình hoặc chọn workshop phù hợp với mục tiêu hiện tại</h3>
+            </div>
+            <div class="course-track">
+              <article class="workshop-card">
+                <span>Workshop</span>
+                <h4>AI cho content creator</h4>
+                <p>3 giờ thực hành tạo ý tưởng, script, hình ảnh và lịch đăng.</p>
+                <button class="small-button" data-add-cart="course-ai-marketing">Đăng ký</button>
+              </article>
+              <article class="workshop-card">
+                <span>Bootcamp</span>
+                <h4>AI Foundation</h4>
+                <p>Nền tảng dùng AI an toàn, có kiểm chứng và đúng workflow.</p>
+                <button class="small-button" data-add-cart="course-ai-foundation">Đăng ký</button>
+              </article>
+              <article class="workshop-card is-featured">
+                <span>Live class</span>
+                <h4>Marketing Automation</h4>
+                <p>Kết nối AI, Sheet, CRM mini và báo cáo campaign.</p>
+                <button class="small-button" data-open-qr="course-ai-marketing">QR khóa học</button>
+              </article>
+              <article class="workshop-card">
+                <span>Service</span>
+                <h4>AI Agent cho CSKH</h4>
+                <p>Thiết kế chatbot/agent trả lời FAQ và tạo ticket.</p>
+                <button class="small-button" data-add-cart="service-agent-setup">Đặt lịch</button>
+              </article>
+            </div>
+          </section>
+
+          <section class="ldp-band ldp-teal">
+            <div class="ldp-heading centered">
+              <span class="mini-label">Desire / Thư viện ứng dụng</span>
+              <h3>Kho tài liệu giúp học viên biến kiến thức thành tài sản làm việc</h3>
+            </div>
+            <div class="library-grid">
+              <article class="resource-card compact">
+                <div class="resource-cover cover-blue"><span>Guide</span><strong>AI Email</strong></div>
+                <h4>Email chuyên nghiệp bằng AI</h4>
+                <p>Template cho sales, HR, chăm sóc khách hàng.</p>
+              </article>
+              <article class="resource-card compact">
+                <div class="resource-cover cover-teal"><span>Sheet</span><strong>Report</strong></div>
+                <h4>Google Sheets + AI</h4>
+                <p>Mẫu dashboard theo dõi campaign và doanh thu.</p>
+              </article>
+              <article class="resource-card compact">
+                <div class="resource-cover cover-coral"><span>Video</span><strong>Shorts</strong></div>
+                <h4>Script video ngắn</h4>
+                <p>Hook, outline, CTA và prompt tạo cảnh quay.</p>
+              </article>
+              <article class="resource-card compact">
+                <div class="resource-cover cover-dark"><span>Risk</span><strong>AI Safe</strong></div>
+                <h4>Checklist bảo mật AI</h4>
+                <p>Quy trình tránh lộ dữ liệu và kiểm chứng đầu ra.</p>
+              </article>
+              <article class="resource-card compact">
+                <div class="resource-cover cover-gold"><span>Prompt</span><strong>Sales</strong></div>
+                <h4>Prompt bán hàng</h4>
+                <p>Tư vấn sản phẩm, xử lý từ chối và follow-up.</p>
+              </article>
+              <article class="resource-card compact">
+                <div class="resource-cover cover-blue"><span>Agent</span><strong>CSKH</strong></div>
+                <h4>AI Agent căn bản</h4>
+                <p>Thiết kế tri thức, kịch bản hỏi đáp và đo hiệu suất.</p>
+              </article>
+              <article class="resource-card compact">
+                <div class="resource-cover cover-teal"><span>SEO</span><strong>Content</strong></div>
+                <h4>SEO content bằng AI</h4>
+                <p>Research, outline, brief và checklist tối ưu bài viết.</p>
+              </article>
+              <article class="resource-card compact">
+                <div class="resource-cover cover-dark"><span>Ops</span><strong>SME</strong></div>
+                <h4>AI cho vận hành SME</h4>
+                <p>Quy trình đơn hàng, CRM mini và báo cáo tuần.</p>
+              </article>
+            </div>
+            <div class="center-action">
+              <button class="secondary-button" data-nav="catalog">Xem toàn bộ sản phẩm</button>
+            </div>
+          </section>
+
+          <div class="testimonial-row">
+            <article>
+              <p>"Sau khóa học, team tôi tạo được kế hoạch 30 ngày và giảm hơn một nửa thời gian viết nội dung."</p>
+              <strong>Minh Anh</strong>
+              <span>Marketing Lead, SME</span>
+            </article>
+            <article>
+              <p>"Điểm hay nhất là không chỉ học prompt, mà học cách kiểm chứng và biến thành quy trình."</p>
+              <strong>Quốc Huy</strong>
+              <span>Founder, Agency nhỏ</span>
+            </article>
+            <article>
+              <p>"Phần automation với Google Sheets và báo cáo giúp tôi áp dụng ngay cho khách hàng."</p>
+              <strong>Thu Hà</strong>
+              <span>Freelance Consultant</span>
+            </article>
+          </div>
+
+          <section class="ldp-band ldp-blue why-band">
+            <div class="ldp-heading centered">
+              <span class="mini-label">Desire / Lý do tin tưởng</span>
+              <h3>Vì sao người học chọn Cam Ranh AI thay vì chỉ xem video miễn phí</h3>
+            </div>
+            <div class="reason-grid">
+              <article>
+                <span>1</span>
+                <strong>Học bằng việc thật</strong>
+                <p>Mỗi module gắn với một workflow có thể áp dụng ngay trong công việc.</p>
+              </article>
+              <article>
+                <span>2</span>
+                <strong>Không chạy theo hype</strong>
+                <p>Luôn có bước kiểm chứng, cảnh báo rủi ro dữ liệu và tiêu chí chọn tool.</p>
+              </article>
+              <article>
+                <span>3</span>
+                <strong>Có dashboard học viên</strong>
+                <p>Quản lý khóa đã mua, tiến độ học, điểm hoàn thành và tài nguyên kèm theo.</p>
+              </article>
+              <article>
+                <span>4</span>
+                <strong>Có dịch vụ triển khai</strong>
+                <p>Học xong có thể đặt tư vấn, setup automation hoặc AI agent cho team.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="ldp-band ldp-cream">
+            <div class="ldp-heading centered">
+              <span class="mini-label">Desire / Quyền lợi học viên</span>
+              <h3>Khi đăng ký, bạn không chỉ mua khóa học, bạn có một hệ thống học và triển khai</h3>
+            </div>
+            <div class="benefit-grid">
+              <article><strong>Thư viện khóa học</strong><span>Truy cập khóa đã mua mọi lúc</span></article>
+              <article><strong>Điểm hoàn thành</strong><span>Tích điểm sau mỗi bài học</span></article>
+              <article><strong>Prompt pack</strong><span>Mẫu prompt theo nghề</span></article>
+              <article><strong>QR thanh toán</strong><span>Mỗi khóa có QR demo riêng</span></article>
+              <article><strong>Hỗ trợ triển khai</strong><span>Tư vấn workflow và automation</span></article>
+            </div>
+          </section>
+
+          <section class="ldp-band ldp-teal">
+            <div class="ldp-heading centered">
+              <span class="mini-label red">Action / Chọn gói</span>
+              <h3>Chọn mức đầu tư phù hợp với mục tiêu ứng dụng AI của bạn</h3>
+            </div>
+            <div class="ldp-pricing-grid">
+              <article class="ldp-price-card">
+                <span>Starter</span>
+                <strong>490.000đ</strong>
+                <p>Prompt Pack + tài liệu tự học</p>
+                <ul>
+                  <li>200 prompt theo nghề</li>
+                  <li>Checklist kiểm chứng AI</li>
+                  <li>Cập nhật tài nguyên 30 ngày</li>
+                </ul>
+                <button class="ghost-button full-button" data-add-cart="template-prompt-pack">Chọn gói</button>
+              </article>
+              <article class="ldp-price-card highlighted">
+                <span>Pro</span>
+                <strong>1.990.000đ</strong>
+                <p>Khóa AI Marketing Automation</p>
+                <ul>
+                  <li>36 bài học thực hành</li>
+                  <li>Dashboard học viên và điểm</li>
+                  <li>Tặng Prompt Pack 200 mẫu</li>
+                </ul>
+                <button class="primary-button full-button" data-open-qr="course-ai-marketing">Thanh toán QR</button>
+              </article>
+              <article class="ldp-price-card">
+                <span>Business</span>
+                <strong>9.900.000đ</strong>
+                <p>Audit workflow AI cho doanh nghiệp</p>
+                <ul>
+                  <li>Khảo sát quy trình</li>
+                  <li>Roadmap automation</li>
+                  <li>Workshop nội bộ cho team</li>
+                </ul>
+                <button class="ghost-button full-button" data-add-cart="service-business-audit">Chọn gói</button>
+              </article>
+            </div>
+          </section>
+
+          <section class="ldp-band ldp-gold">
+            <div class="ldp-heading centered">
+              <span class="mini-label">Action / Xử lý phản đối</span>
+              <h3>Câu hỏi thường gặp trước khi đăng ký</h3>
+            </div>
+            <div class="faq-list">
+              <article class="faq-item open">
+                <button class="faq-question" type="button" data-faq-toggle>
+                  Khóa học này phù hợp với người mới không?
+                  <span>+</span>
+                </button>
+                <p>Có. Gói Foundation dành cho người mới, còn AI Marketing Automation phù hợp người đã từng dùng ChatGPT cơ bản.</p>
+              </article>
+              <article class="faq-item">
+                <button class="faq-question" type="button" data-faq-toggle>
+                  Thanh toán QR có kích hoạt khóa học ngay không?
+                  <span>+</span>
+                </button>
+                <p>Trong bản demo, khóa học được kích hoạt ngay sau khi xác nhận. Bản thật sẽ cần cổng thanh toán xác nhận giao dịch.</p>
+              </article>
+              <article class="faq-item">
+                <button class="faq-question" type="button" data-faq-toggle>
+                  Tôi có quản lý được tiến độ và điểm không?
+                  <span>+</span>
+                </button>
+                <p>Có. Trang tài khoản học viên hiển thị khóa đã mua, tiến độ, điểm hoàn thành và trạng thái kích hoạt.</p>
+              </article>
+              <article class="faq-item">
+                <button class="faq-question" type="button" data-faq-toggle>
+                  Doanh nghiệp có thể mua dịch vụ triển khai riêng không?
+                  <span>+</span>
+                </button>
+                <p>Có. Bạn có thể bán gói audit workflow, setup AI agent, đào tạo team và automation theo nhu cầu.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="ldp-final-cta">
+            <span class="mini-label">Action / CTA cuối</span>
+            <h3>Bắt đầu biến AI thành workflow làm việc thật trong 30 ngày.</h3>
+            <div class="hero-actions">
+              <button class="primary-button" data-open-qr="course-ai-marketing">Thanh toán QR khóa Pro</button>
+              <button class="secondary-button" data-nav="account">Xem trang học viên</button>
+            </div>
+          </section>
+        </section>
+
+        <section class="section" id="services">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">AI services</p>
+              <h2>Dịch vụ AI cho cá nhân và doanh nghiệp</h2>
+            </div>
+          </div>
+          <div class="service-layout">
+            <article class="service-feature">
+              <span class="tag">Managed AI</span>
+              <h3>Triển khai AI workflow trọn gói</h3>
+              <p>
+                Khảo sát quy trình, thiết kế automation, kết nối dữ liệu, đào tạo
+                đội ngũ và bàn giao dashboard vận hành.
+              </p>
+              <button class="primary-button" data-nav="catalog">Chọn gói dịch vụ</button>
+            </article>
+            <div class="service-stack">
+              <div class="service-row">
+                <strong>Tài khoản & license</strong>
+                <span>Quản lý gói ChatGPT, Midjourney, Canva AI, automation tools.</span>
+              </div>
+              <div class="service-row">
+                <strong>Prompt & template</strong>
+                <span>Bộ prompt theo nghề, Notion, Google Sheets, CRM mini.</span>
+              </div>
+              <div class="service-row">
+                <strong>Tư vấn doanh nghiệp</strong>
+                <span>Audit workflow, đào tạo nhân sự, xây quy trình kiểm chứng AI.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="account">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Customer portal</p>
+              <h2>Tài khoản học viên</h2>
+            </div>
+            <button class="secondary-button" id="accountLoginCta">Đăng nhập học viên</button>
+          </div>
+          <div class="student-suite">
+            <div class="feature-table-wrap">
+              <table class="feature-table">
+                <thead>
+                  <tr>
+                    <th>Tính năng học viên</th>
+                    <th>Starter</th>
+                    <th>Pro</th>
+                    <th>Business</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Truy cập khóa học đã mua</td>
+                    <td>✓</td>
+                    <td>✓</td>
+                    <td>✓</td>
+                  </tr>
+                  <tr>
+                    <td>Điểm hoàn thành bài học</td>
+                    <td>✓</td>
+                    <td>✓</td>
+                    <td>✓</td>
+                  </tr>
+                  <tr>
+                    <td>Template workflow nâng cao</td>
+                    <td>-</td>
+                    <td>✓</td>
+                    <td>✓</td>
+                  </tr>
+                  <tr>
+                    <td>Tư vấn triển khai cho team</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>✓</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="pricing-grid">
+              <article class="pricing-card">
+                <span>Starter</span>
+                <strong>490.000đ</strong>
+                <small>Prompt pack + tài nguyên nhập môn</small>
+              </article>
+              <article class="pricing-card highlighted">
+                <span>Pro</span>
+                <strong>1.990.000đ</strong>
+                <small>Khóa học + template + dashboard học viên</small>
+              </article>
+              <article class="pricing-card">
+                <span>Business</span>
+                <strong>9.900.000đ</strong>
+                <small>Đào tạo team + audit workflow</small>
+              </article>
+            </div>
+          </div>
+          <div class="account-panel" id="accountPanel"></div>
+        </section>
+
+        <section class="section" id="admin">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Admin dashboard</p>
+              <h2>Quản trị sản phẩm, khóa học và doanh thu</h2>
+            </div>
+            <button class="secondary-button" id="adminLoginCta">Đăng nhập admin</button>
+          </div>
+
+          <div id="adminLocked" class="locked-panel">
+            <h3>Đăng nhập admin để quản lý website</h3>
+            <p>Email demo: <strong>admin@camranhai.vn</strong> | Mật khẩu: <strong>admin123</strong></p>
+            <button class="primary-button" id="adminLoginButton">Mở form đăng nhập</button>
+          </div>
+
+          <div class="admin-dashboard hidden" id="adminDashboard">
+            <div class="stat-grid">
+              <article class="stat-card">
+                <span>Doanh thu</span>
+                <strong id="statRevenue">0đ</strong>
+              </article>
+              <article class="stat-card">
+                <span>Đơn hàng</span>
+                <strong id="statOrders">0</strong>
+              </article>
+              <article class="stat-card">
+                <span>Sản phẩm</span>
+                <strong id="statProducts">0</strong>
+              </article>
+              <article class="stat-card">
+                <span>Giá trị TB</span>
+                <strong id="statAov">0đ</strong>
+              </article>
+            </div>
+
+            <div class="admin-grid">
+              <section class="admin-panel">
+                <div class="panel-title">
+                  <h3>Biểu đồ doanh thu</h3>
+                  <span>7 đơn gần nhất</span>
+                </div>
+                <canvas id="revenueChart" height="220"></canvas>
+              </section>
+
+              <section class="admin-panel">
+                <div class="panel-title">
+                  <h3>Thêm / sửa sản phẩm</h3>
+                  <span>Course, service, account</span>
+                </div>
+                <form id="productForm" class="product-form">
+                  <input type="hidden" id="productId" />
+                  <label>
+                    Tên sản phẩm
+                    <input id="productName" required placeholder="Ví dụ: Khóa AI Marketing" />
+                  </label>
+                  <label>
+                    Loại
+                    <select id="productType">
+                      <option value="course">Khóa học</option>
+                      <option value="service">Dịch vụ</option>
+                      <option value="account">Tài khoản</option>
+                    </select>
+                  </label>
+                  <label>
+                    Giá bán
+                    <input id="productPrice" required type="number" min="0" step="10000" placeholder="1990000" />
+                  </label>
+                  <label>
+                    Nhãn
+                    <input id="productBadge" placeholder="Best seller" />
+                  </label>
+                  <label>
+                    Số bài học
+                    <input id="productLessons" type="number" min="1" step="1" placeholder="24" />
+                  </label>
+                  <label>
+                    Điểm tối đa
+                    <input id="productPoints" type="number" min="1" step="1" placeholder="100" />
+                  </label>
+                  <label class="form-full">
+                    Mô tả
+                    <textarea id="productDescription" rows="3" required placeholder="Mô tả ngắn về sản phẩm"></textarea>
+                  </label>
+                  <div class="form-actions">
+                    <button class="primary-button" type="submit">Lưu sản phẩm</button>
+                    <button class="ghost-button" type="button" id="resetProductForm">Làm mới</button>
+                  </div>
+                </form>
+              </section>
+            </div>
+
+            <section class="admin-panel">
+              <div class="panel-title">
+                <h3>Danh sách sản phẩm</h3>
+                <span>Thêm, xóa, sửa trực tiếp</span>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Tên</th>
+                      <th>Loại</th>
+                      <th>Giá</th>
+                      <th>Trạng thái</th>
+                      <th>Thao tác</th>
+                    </tr>
+                  </thead>
+                  <tbody id="productTable"></tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="admin-panel">
+              <div class="panel-title">
+                <h3>Đơn hàng gần đây</h3>
+                <span>Thanh toán online demo</span>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Mã đơn</th>
+                      <th>Khách hàng</th>
+                      <th>Sản phẩm</th>
+                      <th>Thanh toán</th>
+                      <th>Tổng</th>
+                    </tr>
+                  </thead>
+                  <tbody id="orderTable"></tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+      </div>
+    </div>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+      <div class="drawer-head">
+        <h3>Giỏ hàng</h3>
+        <button class="icon-button" id="closeCart" aria-label="Đóng giỏ hàng">Close</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-summary">
+        <div>
+          <span>Tạm tính</span>
+          <strong id="cartTotal">0đ</strong>
+        </div>
+        <button class="primary-button full-button" id="checkoutButton">Thanh toán online</button>
+      </div>
+    </aside>
+
+    <div class="modal-backdrop hidden" id="modalBackdrop"></div>
+
+    <section class="modal hidden" id="loginModal" aria-modal="true" role="dialog">
+      <div class="modal-head">
+        <h3>Đăng nhập</h3>
+        <button class="icon-button modal-close" data-close-modal="loginModal">Close</button>
+      </div>
+      <form id="loginForm" class="stack-form">
+        <label>
+          Email
+          <input id="loginEmail" type="email" required placeholder="you@example.com" />
+        </label>
+        <label>
+          Mật khẩu
+          <input id="loginPassword" type="password" required placeholder="Nhập mật khẩu" />
+        </label>
+        <p class="form-note">
+          Admin demo: admin@camranhai.vn / admin123. Tài khoản học viên có thể dùng email bất kỳ.
+        </p>
+        <button class="primary-button full-button" type="submit">Đăng nhập</button>
+      </form>
+    </section>
+
+    <section class="modal hidden" id="checkoutModal" aria-modal="true" role="dialog">
+      <div class="modal-head">
+        <h3>Thanh toán online</h3>
+        <button class="icon-button modal-close" data-close-modal="checkoutModal">Close</button>
+      </div>
+      <form id="checkoutForm" class="stack-form">
+        <label>
+          Họ tên
+          <input id="checkoutName" required placeholder="Nguyễn Văn A" />
+        </label>
+        <label>
+          Email nhận khóa học
+          <input id="checkoutEmail" type="email" required placeholder="hocvien@example.com" />
+        </label>
+        <label>
+          Cổng thanh toán
+          <select id="paymentMethod">
+            <option value="PayOS">PayOS</option>
+            <option value="MoMo">MoMo</option>
+            <option value="VNPay">VNPay</option>
+            <option value="Stripe">Stripe</option>
+          </select>
+        </label>
+        <div class="checkout-total">
+          <span>Tổng thanh toán</span>
+          <strong id="checkoutTotal">0đ</strong>
+        </div>
+        <div class="payment-qr-box">
+          <canvas id="checkoutQr" width="184" height="184" aria-label="QR thanh toán demo"></canvas>
+          <div>
+            <strong>QR thanh toán khóa học</strong>
+            <span id="checkoutQrText">Tạo tự động theo giỏ hàng.</span>
+          </div>
+        </div>
+        <p class="form-note">
+          Đây là luồng demo. Khi triển khai thật cần kết nối API thanh toán và backend xác nhận giao dịch.
+        </p>
+        <button class="primary-button full-button" type="submit">Xác nhận thanh toán</button>
+      </form>
+    </section>
+
+    <section class="modal hidden" id="qrModal" aria-modal="true" role="dialog">
+      <div class="modal-head">
+        <h3>QR thanh toán khóa học</h3>
+        <button class="icon-button modal-close" data-close-modal="qrModal">Close</button>
+      </div>
+      <div class="qr-modal-body">
+        <canvas id="productQr" width="220" height="220" aria-label="QR thanh toán sản phẩm"></canvas>
+        <div>
+          <strong id="qrProductName">Khóa học</strong>
+          <span id="qrProductPrice">0đ</span>
+          <p class="form-note">QR demo để trình bày giao diện. Bản production cần VietQR/PayOS/VNPay và tài khoản ngân hàng thật.</p>
+          <button class="primary-button full-button" id="qrAddToCart">Thêm vào giỏ</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
